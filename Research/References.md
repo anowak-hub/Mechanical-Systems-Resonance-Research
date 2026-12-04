@@ -7,7 +7,7 @@
     - https://ocw.mit.edu/?utm_source=chatgpt.com
 
 ## Structural Dynamics and Modal Analysis
-- Modal Analysis - Natrual Frequencoes and Mode Shapes 
+- Modal Analysis - Natrual Frequencies and Mode Shapes 
     - https://casrai.org/guides/modal-analysis?utm_source=chatgpt.com 
 
 ## Programming Language Documentation
