@@ -1,0 +1,6 @@
+zeta,regime,max_error_m,decay_rate_numerical_1_s,decay_rate_analytical_1_s,log_decrement_numerical,log_decrement_analytical,settling_time_numerical_s,settling_time_estimate_s
+0.000000,undamped,7.445812e-10,8.108615e-08,0.000000e+00,5.095106e-08,0.000000e+00,inf,
+0.100000,underdamped,1.055421e-10,9.999618e-01,1.000000e+00,6.315143e-01,6.314839e-01,3.838000e+00,3.917048e+00
+0.300000,underdamped,1.211210e-10,2.999803e+00,3.000000e+00,1.975870e+00,1.975970e+00,1.123000e+00,1.319726e+00
+1.000000,critically damped,2.319929e-11,,1.000000e+01,,,5.830000e-01,
+2.000000,overdamped,3.219858e-10,,2.679492e+00,,,1.487000e+00,
